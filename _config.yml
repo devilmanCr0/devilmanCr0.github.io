@@ -9,6 +9,9 @@ google_analytics: false
 theme: null
 #remote_theme: devilmanCr0/jekyll-theme-devil 
 
+sass:
+  quiet_deps: true
+
 # for resources collection
 collections:
   blogs:

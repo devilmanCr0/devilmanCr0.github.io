@@ -1,11 +1,11 @@
-@use "rouge-base16-dark";
-@use "default_colors";
+@import "rouge-base16-dark";
+@import "default_colors";
 
-$body-background: default_colors.$cod-grey !default;
-$body-foreground: default_colors.$gallery !default;
-$header: default_colors.$bright_red !default;
-$blockquote-color: default_colors.$silver-chalice !default;
-$blockquote-border: default_colors.$dove-grey !default;
+$body-background: $cod-grey !default;
+$body-foreground: $gallery !default;
+$header: $bright_red !default;
+$blockquote-color: $silver-chalice !default;
+$blockquote-border: $dove-grey !default;
 $container-max-width: 1000px;
 
 @mixin media-max-width($max-width) {
@@ -55,12 +55,12 @@ body {
 .nav_btn:hover {
   background-color: white;
   border-color: red ;
-  color: default_colors.$blood_red;
+  color: $blood_red;
 
 }
 
 .nav_btn a {
-  padding: 0 8px; color: default_colors.$blood_red;
+  padding: 0 8px; color: $blood_red;
   position: relative;
   cursor: pointer;
 }
@@ -94,7 +94,7 @@ li {
 header {
   background: rgba(0, 0, 0, 0.1);
   width: 100%;
-  border-bottom: 1px dashed default_colors.$blood_red; //header;
+  border-bottom: 1px dashed $blood_red; //header;
   line-height: 0;
  // margin: 0 0 40px 0;
   background: $body-background url("../images/bkg.jpg") 0 0;
@@ -146,7 +146,7 @@ header h1 {
   margin: 0 0 0 -40px;
   font-weight: bold;
   font-family: 'Papyrus', sans-serif;
-  color: default_colors.$bright_red;//$header;
+  color: $bright_red;//$header;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1),
                0 0 5px rgba(181, 232, 83, 0.1),
                0 0 10px rgba(181, 232, 83, 0.1);
@@ -257,7 +257,7 @@ code.highlighter-rouge {
   border: 1px solid rgba(255, 255, 255, 0.15);
   padding: 0px 3px;
   margin: 0px -3px;
-  color: default_colors.$blood_red;
+  color: $blood_red;
   border-radius: 2px;
 }
 
