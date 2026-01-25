@@ -3,7 +3,7 @@
 
 $body-background: default_colors.$cod-grey !default;
 $body-foreground: default_colors.$gallery !default;
-$header: default_colors.$conifer !default;
+$header: default_colors.$bright_red !default;
 $blockquote-color: default_colors.$silver-chalice !default;
 $blockquote-border: default_colors.$dove-grey !default;
 $container-max-width: 1000px;
@@ -24,7 +24,6 @@ body {
   font-family: 'Papyrus', sans-serif;
 }
 
-/* General & 'Reset' Stuff */
 
 .container #main_content {
   width: 90%;
@@ -32,6 +31,41 @@ body {
   margin: 0 auto;
   //padding-top: 200px
 }
+
+// For Nav Bar
+.nav_bar {
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2px 0 0 0; 
+  position: relative;
+}
+
+.nav_btn {
+  position: relative;
+  margin: 2px 0 0 0;
+
+
+
+  border-radius: 1rem;
+  //text-align: center;
+  box-shadow: black;
+}
+
+.nav_btn:hover {
+  background-color: white;
+  border-color: red ;
+  color: default_colors.$blood_red;
+
+}
+
+.nav_btn a {
+  padding: 0 8px; color: default_colors.$blood_red;
+  position: relative;
+  cursor: pointer;
+}
+
+
 
 section {
   display: block;
@@ -60,7 +94,7 @@ li {
 header {
   background: rgba(0, 0, 0, 0.1);
   width: 100%;
-  border-bottom: 1px dashed default_colors.$conifer; //header;
+  border-bottom: 1px dashed default_colors.$blood_red; //header;
   line-height: 0;
  // margin: 0 0 40px 0;
   background: $body-background url("../images/bkg.jpg") 0 0;
@@ -111,8 +145,8 @@ header h1 {
   line-height: 1.5;
   margin: 0 0 0 -40px;
   font-weight: bold;
-  font-family: 'Terminus', sans-serif;
-  color: default_colors.$conifer;//$header;
+  font-family: 'Papyrus', sans-serif;
+  color: default_colors.$bright_red;//$header;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1),
                0 0 5px rgba(181, 232, 83, 0.1),
                0 0 10px rgba(181, 232, 83, 0.1);
@@ -154,7 +188,7 @@ section img {
 
 h1, h2, h3, h4, h5, h6 {
   font-weight: normal;
-  font-family: 'Terminus', sans-serif;
+  font-family: 'Papyrus', sans-serif;
   color: $header;
   letter-spacing: -0.03em;
   text-shadow: 0 1px 1px rgba(0, 0, 0, 0.1),
@@ -223,7 +257,7 @@ code.highlighter-rouge {
   border: 1px solid rgba(255, 255, 255, 0.15);
   padding: 0px 3px;
   margin: 0px -3px;
-  color: #aa759f;
+  color: default_colors.$blood_red;
   border-radius: 2px;
 }
 
