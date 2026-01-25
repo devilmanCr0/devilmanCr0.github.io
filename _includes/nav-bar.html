@@ -1,10 +1,9 @@
 <div class="nav_bar">
-        <div class="nav_btn">
-                <a href="{{ site.baseurl }}/placeholder/">Test 1</a>
-        </div>
-
-        <div class="nav_btn">
-                <a href="{{ site.baseurl }}/PLACEHOLDER/">placeholder</a>
-        </div>
+  {% for collection in site.collections %}
+    {% unless collection.label == "posts" %}
+      <div class="nav_btn">
+        <a href="{{ collection.label | relative_url }}/"> {{ collection.label }} </a>
+      </div>
+    {% endunless %}
+  {% endfor %}
 </div>
-
